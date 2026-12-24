@@ -113,10 +113,11 @@ orthography2ipa keeps an enabled lexicon for the whole process, so the other cal
 |---|---|---|
 | `No pocketsphinx hmm model provided` | `lang` is not English and `hmm` is not set. | Set `hmm`. |
 | `No pronunciation available` | `lang` is not English, and `phonemes` and `dict` are not set. | Set `phonemes` or `dict`. |
-| `words` ... `not in pronunciation dictionary` | A word is not in the dictionary, and the guess gives no result. | Set `phonemes`, or install the `g2p` extra. |
+| `words` ... `not in pronunciation dictionary` | A word is not in the dictionary, or the plugin cannot read the `dict` file, and the guess gives no result. | Check the `dict` path. Set `phonemes`, or install the `g2p` extra for an unknown word. |
 | `G2P guessed phones` | The dictionary does not use a guessed phone. | Set `phonemes`. |
 
 The guess gives no result when the `g2p` extra is absent, when a sound has no ARPAbet symbol, or when the engine fails.
+When the guess gives a result and the plugin cannot read the `dict` file, the load fails with an `OSError`.
 
 ---
 

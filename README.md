@@ -63,7 +63,7 @@ These keys go in the entry:
 | `lang` | `en-us` | Language of the wake word. The plugin does not read the global `lang` of `mycroft.conf`. |
 | `packaged_lexicons` | `true` | The phoneme guess uses the installed [o2i-lexicons](https://github.com/TigreGotico/o2i-lexicons) data. |
 | `sample_rate` | `16000` | Sample rate of the audio, in Hz. |
-| `phoneme_duration` | `120` | Milliseconds for each phone, to compute `expected_duration`. |
+| `phoneme_duration` | `120` | Milliseconds for each phone, to compute `expected_duration`. A `.` in `phonemes` counts as a phone. When the phones come from the dictionary, the plugin counts the letters of the wake word instead. |
 | `expected_duration` | computed | Length of the wake word, in seconds. Detection does not use it. |
 
 ## Wake words of more than one word
@@ -113,7 +113,6 @@ True
 
 | Page | What you get there |
 |---|---|
-| [Documentation index](docs/index.md) | All the pages of this repository. |
 | [Pronunciation](docs/pronunciation.md) | Phonemes, the dictionary, the phoneme guess and the load errors. |
 | [Languages and acoustic models](docs/models.md) | How to use a language other than English. |
 | [Use from Python](docs/python.md) | The class and its methods. |
