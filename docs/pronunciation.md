@@ -103,6 +103,7 @@ It uses [orthography2ipa](https://github.com/TigreGotico/orthography2ipa) to get
 
 With `packaged_lexicons`, the guess uses the [o2i-lexicons](https://github.com/TigreGotico/o2i-lexicons) lexicon of the language, when the package has one.
 English uses the en-GB lexicon.
+The guess uses only the exceptions of that lexicon, which are words that no spelling rule can reach. It does not use the patches of the package.
 
 orthography2ipa keeps an enabled lexicon for the whole process, so the other callers in that process use it too.
 `false` does not disable a lexicon that another caller enabled.

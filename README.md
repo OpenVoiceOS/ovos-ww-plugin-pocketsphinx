@@ -61,7 +61,7 @@ These keys go in the entry:
 | `dict` | bundled `cmudict-en-us.dict` for English | Pronunciation dictionary. The plugin reads it when it has no `phonemes` value. |
 | `hmm` | bundled model for English | Directory of the acoustic model. Another language must set it. |
 | `lang` | `en-us` | Language of the wake word. The plugin does not read the global `lang` of `mycroft.conf`. |
-| `packaged_lexicons` | `true` | The phoneme guess uses the installed [o2i-lexicons](https://github.com/TigreGotico/o2i-lexicons) data. |
+| `packaged_lexicons` | `true` | The phoneme guess uses the exceptions of the installed [o2i-lexicons](https://github.com/TigreGotico/o2i-lexicons) package. |
 | `sample_rate` | `16000` | Sample rate of the audio, in Hz. |
 | `phoneme_duration` | `120` | Milliseconds for each phone, to compute `expected_duration`. A `.` in `phonemes` counts as a phone. When the phones come from the dictionary, the plugin counts the letters of the wake word instead. |
 | `expected_duration` | computed | Length of the wake word, in seconds. Detection does not use it. |
