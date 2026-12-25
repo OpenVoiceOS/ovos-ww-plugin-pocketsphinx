@@ -1,28 +1,64 @@
 # Changelog
 
-## [0.1.4a3](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.1.4a3) (2024-09-11)
+## [0.4.0a3](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.4.0a3) (2026-12-25)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/V0.1.4a2...0.1.4a3)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.4.0a2...0.4.0a3)
 
 **Merged pull requests:**
 
-- feat:semver [\#7](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/7) ([JarbasAl](https://github.com/JarbasAl))
+- docs: rewrite the README and add a docs folder [\#20](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/20) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
-## [V0.1.4a2](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/V0.1.4a2) (2024-03-15)
+## [0.4.0a2](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.4.0a2) (2026-12-25)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/V0.1.4a1...V0.1.4a2)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.4.0a1...0.4.0a2)
 
-**Fixed bugs:**
+**Merged pull requests:**
 
-- downgrade pocketsphinx - revert pull/4 [\#5](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/5) ([JarbasAl](https://github.com/JarbasAl))
+- test: use words that the en-GB lexicon still has [\#21](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/21) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
-## [V0.1.4a1](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/V0.1.4a1) (2024-03-12)
+## [0.4.0a1](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.4.0a1) (2026-11-03)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/V0.1.3...V0.1.4a1)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.3.1a1...0.4.0a1)
 
-**Implemented enhancements:**
+**Merged pull requests:**
 
-- Update requirements.txt [\#4](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/4) ([JarbasAl](https://github.com/JarbasAl))
+- feat: use the packaged o2i lexicons in the phoneme guess [\#17](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/17) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.3.1a1](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.3.1a1) (2026-11-03)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.3.0a1...0.3.1a1)
+
+**Merged pull requests:**
+
+- fix: guess phonemes from the pronunciation the engine chooses [\#16](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/16) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.3.0a1](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.3.0a1) (2026-08-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.2.2a1...0.3.0a1)
+
+**Merged pull requests:**
+
+- feat: optional G2P phoneme guessing via orthography2ipa and scriptconv [\#13](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/13) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.2.2a1](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.2.2a1) (2026-08-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.2.1a1...0.2.2a1)
+
+**Merged pull requests:**
+
+- fix: replace phoneme\_guesser with real pronunciation dictionaries [\#11](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/11) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.2.1a1](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.2.1a1) (2026-08-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/V0.1.4...0.2.1a1)
+
+**Merged pull requests:**
+
+- fix: port to pocketsphinx 5 for current Python versions [\#9](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/9) ([JarbasAl](https://github.com/JarbasAl))
+
+## [V0.1.4](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/V0.1.4) (2024-09-11)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.1.4...V0.1.4)
 
 
 
