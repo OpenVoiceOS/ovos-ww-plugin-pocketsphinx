@@ -135,28 +135,28 @@ class TestPackagedLexicons(unittest.TestCase):
 
     def test_guess_uses_the_packaged_lexicon(self):
         from ovos_ww_plugin_pocketsphinx import guess_phonemes
-        expected = lexicon_arpa("yacht")
-        self.assertEqual(expected, "Y AA T")  # the bundled cmudict entry
-        self.assertEqual(guess_phonemes("yacht", "en-us"), expected)
+        expected = lexicon_arpa("sioux")
+        self.assertEqual(expected, "S UW")  # the bundled cmudict entry
+        self.assertEqual(guess_phonemes("sioux", "en-us"), expected)
 
     def test_off_equals_plain_orthography2ipa(self):
         import orthography2ipa
         from ovos_ww_plugin_pocketsphinx import guess_phonemes
-        off = guess_phonemes("yacht", "en-us", packaged_lexicons=False)
+        off = guess_phonemes("sioux", "en-us", packaged_lexicons=False)
         self.assertEqual(orthography2ipa.available_lexicon_codes(), [])
-        plain = to_arpa(orthography2ipa.G2P("en").transcribe("yacht"))
+        plain = to_arpa(orthography2ipa.G2P("en").transcribe("sioux"))
         self.assertEqual(off, plain)
-        self.assertNotEqual(off, lexicon_arpa("yacht"))
+        self.assertNotEqual(off, lexicon_arpa("sioux"))
 
     def test_plugin_enables_the_lexicon_by_default(self):
-        # "abaci" is not in the bundled cmudict, so the plugin guesses it
-        p = PocketsphinxHotWordPlugin("abaci", {})
-        self.assertEqual(p.phonemes, lexicon_arpa("abaci"))
+        # "southwark" is not in the bundled cmudict, so the plugin guesses it
+        p = PocketsphinxHotWordPlugin("southwark", {})
+        self.assertEqual(p.phonemes, lexicon_arpa("southwark"))
 
     def test_plugin_config_turns_the_lexicon_off(self):
         import orthography2ipa
-        p = PocketsphinxHotWordPlugin("abaci", {"packaged_lexicons": False})
+        p = PocketsphinxHotWordPlugin("southwark", {"packaged_lexicons": False})
         self.assertEqual(orthography2ipa.available_lexicon_codes(), [])
-        plain = to_arpa(orthography2ipa.G2P("en").transcribe("abaci"))
+        plain = to_arpa(orthography2ipa.G2P("en").transcribe("southwark"))
         self.assertEqual(p.phonemes, plain)
-        self.assertNotEqual(p.phonemes, lexicon_arpa("abaci"))
+        self.assertNotEqual(p.phonemes, lexicon_arpa("southwark"))
