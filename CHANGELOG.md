@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.0a2](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.4.0a2) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.4.0a1...0.4.0a2)
+
+**Merged pull requests:**
+
+- test: use words that the en-GB lexicon still has [\#21](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/21) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.4.0a1](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.4.0a1) (2026-11-03)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.3.1a1...0.4.0a1)
