@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.0a3](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.4.0a3) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.4.0a2...0.4.0a3)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#20](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/20) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.4.0a2](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.4.0a2) (2026-12-25)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.4.0a1...0.4.0a2)
@@ -42,11 +50,15 @@
 
 ## [0.2.1a1](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/0.2.1a1) (2026-08-15)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.1.4...0.2.1a1)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/V0.1.4...0.2.1a1)
 
 **Merged pull requests:**
 
 - fix: port to pocketsphinx 5 for current Python versions [\#9](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/pull/9) ([JarbasAl](https://github.com/JarbasAl))
+
+## [V0.1.4](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/tree/V0.1.4) (2024-09-11)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ww-plugin-pocketsphinx/compare/0.1.4...V0.1.4)
 
 
 
